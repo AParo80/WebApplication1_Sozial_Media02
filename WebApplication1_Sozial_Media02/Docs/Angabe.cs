@@ -63,6 +63,114 @@ Speichern und ermöglichen sie die filterung von Peeps.
 implementieren sie die funktion zum liken und ent-liken von chirps.
 Implementieren sie die anzeige der verwendeten Peeps.
 Erlauben sie die erreichbarkeit von benutzrprofilen durch anklicken eines Benutzernamens in einem Chirps
+
+
+
+        Projektübersicht
+Entwicklung einer Social-Media-Plattform, die es Benutzern ermöglicht, kurze Nachrichten ("Chirps") zu verfassen und zu interagieren. Die Anwendung soll auf verschiedenen Endgeräten (Tablets, Mobilgeräte) lauffähig sein.
+
+Modul 1: Benutzerverwaltung & Authentifizierung
+1.1 Registrierung
+Pflichtfelder:
+
+E-Mail-Adresse: Eindeutig.
+Benutzername:
+Maximal 16 alphanumerische Zeichen.
+Nur Buchstaben (A-Z, a-z) und Ziffern (0-9).
+Eindeutig.
+Passwort: Muss aktuellen gängigen Sicherheitsmaßnahmen und Passwortrichtlinien entsprechen.
+Optionale Felder:
+
+Kurzbeschreibung: Maximal 300 Zeichen.
+Anforderungen:
+
+Benutzer sollen die Möglichkeit haben, sich mit einer optionalen Kurzbeschreibung zu registrieren.
+1.2 Login
+Anforderungen:
+
+Benutzer müssen sich sowohl mit ihrer E-Mail-Adresse als auch mit ihrem Benutzernamen anmelden können.
+Implementierung gängiger Sicherheitsmaßnahmen und Passwortrichtlinien.
+Intuitive Login-Ansichten.
+1.3 Benutzerprofile
+Funktionalitäten:
+
+Anzeige der fünf zuletzt verfassten Chirps des Benutzers.
+Anzeige von Benutzerdetails:
+Benutzername
+Kurzbeschreibung (falls vorhanden)
+Registrierungsdatum
+Anzeige der Anzahl der vom Benutzer geposteten Chirps.
+Anzeige der Anzahl der vom Benutzer vergebenen Likes.
+Anzeige der Anzahl der vom Benutzer erhaltenen Likes.
+Benutzerprofile sollen durch Anklicken eines Benutzernamens in einem Chirp erreichbar sein.
+Modul 2: Chirp-Funktionalität
+2.1 Chirp-Erstellung
+Anforderungen für angemeldete Benutzer:
+
+Verfassen von Nachrichten mit maximal 123 Zeichen.
+Automatische Speicherung des Benutzernamens des Verfassers und des Posting-Datums.
+Intuitive Benutzeroberfläche und klare Validierungsrückmeldungen beim Verfassen.
+Beachtung relevanter Sicherheitsstandards.
+2.2 Chirp-Anzeige
+2.2.1 Für anonyme Benutzer:
+
+Anzeige der letzten 5 geposteten Chirps.
+Sortierung absteigend nach Posting-Datum.
+2.2.2 Für angemeldete Benutzer:
+
+Anzeige der letzten 10 geposteten Chirps.
+Sortierung absteigend nach Posting-Datum.
+Anzeige des Benutzernamens des Verfassers, des Inhalts und des Posting-Datums für jeden Chirp.
+2.3 Like-Funktionalität
+Anforderungen für angemeldete Benutzer:
+
+Möglichkeit, Chirps zu "liken" und "ent-liken".
+Modul 3: Peeps (Hashtags)
+3.1 Definition & Syntax
+Peep-Syntax: Hervorhebung von Themen/Begriffen mit dem "Schnabel-Zeichen" (<>).
+Beispiel: <webdev>, <LAP>
+Gültigkeitsregeln für Peeps:
+Ein Peep zählt nur, wenn die Anzahl der alphanumerischen Zeichen mindestens 3 und maximal 16 beträgt.
+Zeichen innerhalb der <> die nicht alphanumerisch sind, beenden den Peep.
+Beispiele:
+Wish me <good<luck! <Softwarentwicklung <webdev <LAP
+<good -> ungültig ("d" ist das letzte alphanumerische Zeichen, danach folgt "<", daher zu kurz)
+<luck! -> ungültig ("k" ist das letzte alphanumerische Zeichen, danach folgt "!", daher zu kurz)
+<webdev -> gültig
+<LAP -> gültig
+<Softwareentwicklung -> ungültig (länger als 16 alphanumerische Zeichen)
+3.2 Speicherung & Anzeige
+Sonderbehandlung und separate Speicherung beim Erstellen eines Chirps, wenn Peeps enthalten sind.
+Anzeige der 5 häufigsten Peeps der letzten 24 Stunden.
+3.3 Filterfunktion
+Möglichkeit, Chirps nach einem bestimmten Peep zu filtern.
+Modul 4: Projektmanagement & Dokumentation
+4.1 Anforderungsanalyse & Planung
+Erstellen Sie folgende Planungsdokumente:
+
+Datenmodell-Skizze: Z.B. als Entity-Relationship-Diagramm (ERD).
+Wireframes der Ansichten: Skizzen der geplanten Benutzeroberflächen.
+4.2 Dokumentation
+Erstellen Sie eine Projektdokumentation mit folgenden Inhalten:
+
+Datenbankdiagramm: Das finale Datenbankmodell.
+Kurzbeschreibung der wichtigsten Anwendungsbestandteile: Maximal 2 Sätze pro Teil (z.B. Controller, Services).
+Umsetzungsschwerpunkte (Priorisierung)
+1. Basis-Features
+Implementierung öffentlich erreichbarer Login- und Registrierungs-Ansichten.
+Ermöglichung der Registrierung mit optionaler Kurzbeschreibung.
+Ermöglichung des Logins per E-Mail-Adresse oder Benutzername.
+2. Kern-Features
+Ermöglichung des Verfassens neuer Chirps für angemeldete Benutzer.
+Sicherstellung der Anzeige von Benutzername, Inhalt und Zeit bei jedem Chirp.
+Umsetzung eines intuitiven User-Flows und klarer Validierungsrückmeldungen.
+Sicherstellung der Einhaltung von Sicherheitsstandards (insbesondere bezüglich Passwörtern und Authentifizierung).
+Speicherung und Filterung von Peeps.
+3. Erweiterte Features
+Implementierung der Like-/Un-Like-Funktion für Chirps.
+Implementierung der Anzeige der 5 häufigsten Peeps der letzten 24 Stunden.
+Ermöglichung der Erreichbarkeit von Benutzerprofilen durch Anklicken eines Benutzernamens in einem Chirp.
+
          */
     }
 }

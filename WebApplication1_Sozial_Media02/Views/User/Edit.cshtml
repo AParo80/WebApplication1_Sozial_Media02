@@ -64,10 +64,24 @@
         </form>
     </div>
 </div>
+@* UserFinden *@
 
 <div>
     <a asp-action="Index">Back to List</a>
 </div>
+
+<hr />
+
+<div>
+    @* // Wenn man async hat muß man await verwenden *@
+
+    @* ACHTUNG Fehler: *@
+    @await Html.PartialAsync("Last5Chirps")
+</div>
+
+
+
+
 
 @section Scripts {
     @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}

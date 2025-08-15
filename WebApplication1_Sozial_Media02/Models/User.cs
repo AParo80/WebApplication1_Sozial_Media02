@@ -15,7 +15,7 @@ namespace WebApplication1_Sozial_Media02.Models
         [EmailAddress(ErrorMessage = "Keine gültige E-Mail!")]
         public string EMail { get; set; }
         [StringLength(300, ErrorMessage = "Must be between 5 and 300 characters", MinimumLength = 5)]
-        public string Bio { get; set; }
+        public string? Bio { get; set; }
         [Required]
         public DateTime Registration { get; set; } = DateTime.Now;
 
@@ -36,6 +36,6 @@ namespace WebApplication1_Sozial_Media02.Models
 
         public string? PasswordHash { get; set; }
         public string? PasswordSalt { get; set; }
-        public List<Chirp>? LiekedChirp { get; set; } = new List<Chirp>();
+        public List<UserChirpLike>? LikedChirp { get; set; } = new List<UserChirpLike>();
     }
 }

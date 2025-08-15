@@ -4,6 +4,6 @@
     {
         public int ID { get; set; }
         public string Term { get; set; }
-        public List<Chirp>? ChirpListe { get; set; } = new List<Chirp>();
+        public List<ChirpPeep>? ChirpListe { get; set; } = new List<ChirpPeep>();
     }
 }

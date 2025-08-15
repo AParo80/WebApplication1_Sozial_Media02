@@ -11,7 +11,7 @@ namespace WebApplication1_Sozial_Media02.Models
         public int? UserID { get; set; }
         public User? User { get; set; }
         public DateTime CPostingDate { get; set; } = DateTime.Now;
-        public List<Peep>? PeepListe { get; set; } = new List<Peep>();
-        public List<User>? LikedFrom { get; set; } = new List<User>();
+        public List<ChirpPeep>? PeepListe { get; set; } = new List<ChirpPeep>();
+        public List<UserChirpLike>? LikedFrom { get; set; } = new List<UserChirpLike>();
     }
 }

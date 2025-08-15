@@ -20,11 +20,26 @@
                 <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
                     <ul class="navbar-nav flex-grow-1">
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                            <a class="nav-link text-dark" asp-area="" asp-controller="User" asp-action="Index">UserIndex</a>
                         </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
-                        </li>
+                        @if (Context.Request.Cookies["guid"] != null)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" style="background-color:orangered" asp-area="" asp-controller="User" asp-action="Logout">Logout</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" style="background-color:orangered" asp-area="" asp-controller="Chirp" asp-action="Create">Chirpen</a>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" style="background-color:lawngreen" asp-area="" asp-controller="User" asp-action="LoginForm">Login</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" asp-area="" asp-controller="User" asp-action="Create">CreateUser</a>
+                            </li>
+                        }
                     </ul>
                 </div>
             </div>

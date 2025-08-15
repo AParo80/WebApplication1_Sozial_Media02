@@ -15,5 +15,7 @@ namespace WebApplication1_Sozial_Media02.Data
         }
 
         public DbSet<WebApplication1_Sozial_Media02.Models.User> User { get; set; } = default!;
+        public DbSet<WebApplication1_Sozial_Media02.Models.Peep> Peep { get; set; } = default!;
+        public DbSet<WebApplication1_Sozial_Media02.Models.Chirp> Chirp { get; set; } = default!;
     }
 }
